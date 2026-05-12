@@ -5,7 +5,12 @@
     
 }
 
-
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
 
 .btn-1
 {
@@ -27,6 +32,11 @@
     background-color: #651FFF;
      padding:0px 20px 0px 20px ;
      color: white;
+}
+
+.section-1
+{
+    width: 100%;
 }
 
 
@@ -633,262 +643,301 @@
       width: 250px;
    }
    
-    
+   @media  (max-width:600px)
+   {
+    /* header */
+    header
+    {
+        width: 50%;
+        position: relative;
+    }
+
    
-    
 
-    
-
-
-
-
-
-@media screen and (max-width:768px)
-
-
-{ 
-
-     
-     
-    .section-1{
-
-       width: 134%;
-    }
-
-    .section-7
+    .btn-1,.btn-2
     {
-        width: 114%;
-    }
-
-    .box1
-
-    {
-         width: 64%;
-         margin-left: -11px;
-    }
-
-    .box2
-    {
-        width: 65%;
-        margin-top: 23px;
-    }
-
-
-    .section-8
-    {
-        margin-top: 580px;
-        margin-left: 37px;
+       
+        width: 30%;
+        font-size: 10px;
+        padding: 0px 10px 0px 10px;
         
-    }
+        
 
-    .section-9
-    {
-        width: 107%;
-        margin-left: 30px;
-       
-    }
-
-    .work2
-    {
-        margin-top: 153px;
-    }
-
-    
-    .sec7-cards
-    {
-        display: flex;
-        flex-direction: column;
-    }
-   
-    
-    .btn-1{
-
-        margin-left: 168px;
     }
     
-
-    .section-2 img
+    .btn-1
     {
-       width: 108%;
-       
-    }
-
-    .section-3
-    {
-        margin-left: 40px;
-    }
-
-    .lightening
-    {
-        width: 80%;
-    }
-
-    .title
-    {
-        width: 60%;
         margin-left: 60px;
     }
-
-    .file
-    {
-        width: 85%;
-        margin-left: 42px;
-    }
-
-    .file2
-    {
-        width: 85%;
-        margin-left: 43px;
-    }
-
-    .files
-    {
-        gap: 10%;
-    }
-
-    .section-1
-    {
-        width: 109%;
-    }
-
-    .section-4
-    {
-        margin-left: 40px;
-    }
-
-    .file-sharing
-    {
-        margin-left: 30px;
-    }
     
-    .section-5
+    /* section1 */
+
+    .sec1-btn
     {
-        margin-left: 68px;
-        text-align: center;
+        gap: 0px;
     }
 
-    .sec-5-btn
+    .section-1 > span
     {
-       justify-content: center;
+        font-size: 30px;
     }
-
-    .sec-6-title
+    .section-1 > span > span
     {
-        text-align: center;
-        margin-left: 20px;
+        font-size: 30px;
     }
-
-    .section-6{
-
-        margin-left: 61px;
-    }
-
-    .sec-6-info
+    .info > span
     {
-        text-align: center;
+        font-size: 12px;
     }
 
-    .sec-6-banner
-    {
-        flex-direction: column;
-        text-align: center;
-    }
+    /* section2 */
 
-    .sec-6-banner span,a
-    {
-        font-size: 13px;
-    }
+    .section-2 img
+   {
+    width: 100%;
+   
+   }
+   
+    /* section 3 */
 
-    .works-line
-    {
-       width: 16%;
-       transform: rotate(90deg);
-       top: 126%;
-       left: 42%;
-    }
+   .section-3 p
+   {
+     font-size: 28px ;
+   }
+
+   .section-3 span
+   {
+    font-size: 12px;
+   }
+
+   /* section 4 */
+
+   .lightening
+   {
+    width: 80%;
+   }
+
+   .title
+   {
+    width: 50%;
+    font-size: 30px;
+     margin-left: 30px;
+   }
+   
+   /* file sharing */
+
+   .file1 , .file2
+   {
+    width: 90%;
+
+   }
+   
+   .file1
+   {
+    margin-left: 20px;
+   }
+
+   .file2{
+    margin-left: 25px;
+   }
+
+   .file-sharing img
+   {
+      width: 90%;
+   }
+
+   /* section5 */
+
+   .section-5
+   {
+    width: 90%;
+    margin-left: 20px;
+    text-align: center;
+   }
+   .sec-part1-title> span
+   {
+    font-size: 25px;
+   }
+
+   .section-5 img
+   {
+     width: 100%;
+   }
+
+   /* section 6 */
+
+   .section-6
+   {
+    text-align: center;
+    margin-left: 13px;
+   }
+
+   .sec-6-title > span
+   {
+    font-size: 25px;
     
-    .ready
-    {
-        flex-direction: column;
-        text-align: center;
-        margin-left: 123px;
-    }
-
-    .sec-11-cards
-    {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .ready-part1
-    {
-        width: 100%;
-    }
-
-    .ready-part2
-    {
-        flex-direction: column;
-        width: 100%;
-        margin-top: 30px;
-    }
-     .ready-part2-img1
-     {
-        width: 55%;
-        margin-left: 98px;
-     }
-
-     .section-12
-     {
-        width: 111%;
-        text-align: center;
-     }
-
-     .support
-     {
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-     }
-
-     .support-info
-      {
-        display: flex;
-        flex-direction: column;
-        margin-left: -270px;
-        
-      }
-
-      .support-info-2
-      {
-        display: flex;
-        flex-direction: column;
-        margin-right: 300px;
-      }
-      .support-info-3
-      {
-        display: flex;
-        flex-direction: column;
-        margin-right: 300px;
-      }
-
-      .copyright
-      {
-        flex-direction: column;
-      }
-
-      .social-media
-      {
-        margin-left: 156px;
-      }
-        
-      .info
-      {
-        padding-left: 0;
-        padding-left: 0;
-        display: block;
-      }
-
-
     
+   }
+
+   .sec-6-title
+   {
+    margin-right: 15px;
+   }
+
+   .sec-6-info
+   {
+    font-size: 12px;
+    margin-left: 20px;
+    margin-right: 30px;
+   }
+
+   .sec-6-banner h4
+
+   {
+    font-size: 15px;
+   }
+
+   .sec-6-banner  span
+   {
+    line-height: 1.1;
+    font-size: 11px;
+   }
+
+   .sec6-part2
+   {
+     flex-direction: column;
+     margin-right: 30px;
+     margin-top: 40px;
+   }
+
+   /* section 7 */
+
+   .sec7-cards
+   {
+   flex-direction: column;
+    margin-left: 20px;
+    width: 225%;
+   }
+
+   .box2
+   {
+    margin-top: 23px;
+    border-radius: 20px;
+   }
+
+   /* section 8 */
+   .section-8
+   {
+    margin-top: 608px;
+   }
+
+   .section-8 > div > span
+   {
+    font-size: 12px;
+   }
+
+   /* section 9 */
+
+   .section-9 > .row
+   {
+    gap: 150px;
+   }
+
+   .works-line
+   {
+     width: 15%;
+    left: 42%;
+    top: 121%;
+    transform: rotate(90deg);
+   }
+
+   /* section 10 */
+
+
+
+   .section-10 > div
+   {
+       flex-direction: column;
+       text-align: center;
+   }
+
+   /* section 11 */
+
+   .section-11 > .row
+   {
+    flex-direction: column;
+   }
+
+   .ready-part1
+   {
+    width: 80%;
+   }
+
+   .ready-part2
+   {
+    flex-direction: column;
+    width: 80%;
+    margin-top: 30px;
+   }
+
+   /* section 12 */
+
+   .section-12
+   {
+    text-align: center;
+    padding-right: 50px;
+   }
+
+   .support
+   {
+     flex-direction: column;
+     margin-right: 40px;
+     text-align: center;
+     justify-content: center;
+     align-items: center;
+     margin-top: 20px;
+     
+   }
+
+   .support-info 
+   { 
+    display: flex;
+     flex-direction:column;
+     margin-right: 220px;
+     
+   }
+
+  
+    
+   .copyright
+   {
+    flex-direction: column;
+   }
+
+   .copyright > p
+   {
+    font-size: 12px;
+   }
+
+   .copyright > img
+   {
+      margin-left: 30px;
+   }
+
+   
+
+   
+   
+   
+
 }
+    
+   
+    
+
+    
+
+
+
+
 
