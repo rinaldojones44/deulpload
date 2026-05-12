@@ -34,6 +34,11 @@ html, body {
      color: white;
 }
 
+.sec1-btn
+{
+    gap: 20px;
+}
+
 .section-1
 {
     width: 100%;
@@ -651,7 +656,11 @@ html, body {
         width: 50%;
         position: relative;
     }
-
+  
+    .sec1-btn
+{
+    gap: 13px;
+}
    
 
     .btn-1,.btn-2
@@ -668,6 +677,11 @@ html, body {
     .btn-1
     {
         margin-left: 60px;
+    }
+
+    .btn-2
+    {
+        margin-left: 4px;
     }
     
     /* section1 */
