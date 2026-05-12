@@ -819,6 +819,12 @@ html, body {
     width: 225%;
    }
 
+   .box1-info > span
+   {
+     display: flex;
+     flex-direction: column;
+   }
+
    .box2
    {
     margin-top: 23px;
